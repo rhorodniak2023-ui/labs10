@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Робота з циклами в JavaScript · Варіант 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Навігація курсу">
+        </nav>
+    </header>
+    <main>
+        <div class="intro">
+            <div>
+                <div class="label">Лабораторна робота № 10 · Варіант 1</div>
+                <h1>Робота з циклами в JavaScript</h1>
+                <p>Оберіть завдання й введіть дані в діалоговому вікні.</p>
+            </div>
+            <div class="pattern" aria-hidden="true">
+                <span></span><span></span><span class="on">1</span><span></span><span></span>
+                <span></span><span class="on">1</span><span class="on">2</span><span class="on">1</span><span></span>
+                <span class="on">1</span><span class="on">2</span><span class="middle">3</span><span class="on">2</span><span class="on">1</span>
+                <span></span><span class="on">1</span><span class="on">2</span><span class="on">1</span><span></span>
+                <span></span><span></span><span class="on">1</span><span></span><span></span>
+            </div>
+        </div>
+        <article>
+            <div class="task">
+                <span class="number">01</span>
+                <div>
+                    <h2>Ромб із цифр</h2>
+                    <p>Введіть розмір <i>n</i>, щоб побудувати ромб із 2<i>n</i> − 1 рядків.</p>
+                </div>
+                <button class="action" id="task1" type="button">Побудувати</button>
+            </div>
+            <pre id="result1" aria-live="polite"></pre>
+        </article>
+        <article>
+            <div class="task">
+                <span class="number">02</span>
+                <div>
+                    <h2>Гармонічний ряд</h2>
+                    <p>Обчисліть суму 1 + 1/2 + 1/3 + … + 1/<i>n</i>.</p>
+                </div>
+                <button class="action" id="task2" type="button">Обчислити</button>
+            </div>
+            <pre id="result2" aria-live="polite"></pre>
+        </article>
+        <article>
+            <div class="task">
+                <span class="number">03</span>
+                <div>
+                    <h2>Вгадай число</h2>
+                    <p>Знайдіть число від 1 до 20 за підказками «більше» і «менше».</p>
+                </div>
+                <button class="action" id="task3" type="button">Почати гру</button>
+            </div>
+            <pre id="result3" aria-live="polite"></pre>
+        </article>
+        <footer>
+            <span>Результати також доступні в консолі браузера (F12).</span>
+            <button id="clear" type="button">Очистити результати</button>
+        </footer>
+    </main>
+</body>
+</html>
